@@ -7,9 +7,9 @@ def load_spreadsheet(file_path, sheet_num):
 
 # File paths
 files = [
-    (r"C:\Users\aidan\PythonProjects\WB stuff\data\Spreadsheet1.xlsx", 1),
-    (r"C:\Users\aidan\PythonProjects\WB stuff\data\Spreadsheet2.xlsx", 2),
-    (r"C:\Users\aidan\PythonProjects\WB stuff\data\Spreadsheet3.xlsx", 3),
+    (r"file\name1.xlsx", 1),
+    (r"file\name2.xlsx", 2),
+    (r"file\name3.xlsx", 3),
 ]
 
 # Load all files
@@ -41,7 +41,7 @@ grouped = grouped[
 ]
 
 # Save output
-output_path = r"C:\Users\aidan\PythonProjects\WB stuff\data\CommonGenes.xlsx"
+output_path = r"output\CommonGenes.xlsx"
 grouped.to_excel(output_path, index=False)
 
 print(f"Saved to {output_path}")
